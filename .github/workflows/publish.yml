@@ -1,0 +1,44 @@
+name: publish
+
+# PyPI 신뢰 게시(Trusted Publishing, OIDC). 태그 v<버전> 을 푸시하면 시험을 통과한 뒤 PyPI 에 올립니다.
+# PyPI 프로젝트 설정의 Trusted Publisher 에 이 저장소(lead788/apick-api-python)와 이 파일 이름(publish.yml)을 등록해야 합니다.
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python-version: ['3.9', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Test
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+
+  publish:
+    needs: test
+    runs-on: ubuntu-24.04
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build
+        run: |
+          python -m pip install --upgrade build
+          python -m build
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1

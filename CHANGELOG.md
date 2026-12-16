@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 (2026-12-16)
+
+- 호출 메서드를 217개에서 332개로 늘렸습니다. 경매 물건 권리분석 묶음(`court_auction_rights_ai_*`·`court_auction_total_ai_*`, 요청·결과·동기), 기업 공시 분석(`dart_financial_trend`·`dart_ownership`·`dart_company_report`), 등기부 AI 권리분석(`registry_ai_analysis`·`registry_realestate_ai`), 법원 경매 분석·감정평가서, 조건별 사업자 검색, 가족관계·건강보험·국민연금 증명 접수, 점검 묶음 상품 등을 더했습니다.
+- 출력 `auto` 를 지원합니다. 형식을 고르는 상품은 파일이면 `ApickBinaryResult`, JSON 이면 `ApickResult` 를 돌려줍니다(`request(..., output="auto")` 도 가능).
+- Added 115 service methods (332 total), including the court auction rights analysis bundle, company disclosure analysis and registry AI analysis, and the `auto` output mode.
+
 ## 1.0.0
 
 - 최초 공개. 의존성 없는 Python 클라이언트: 217개 호출 메서드, `call`·`request`, 파일(바이너리) 결과, 오류 클래스, 키 가림.

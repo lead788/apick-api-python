@@ -3,7 +3,7 @@
 Generated file; do not edit. Built from data/services.json by scripts/generate_python.js.
 """
 
-from typing import Any, Dict, Mapping, Optional
+from typing import Any, Dict, Mapping, Optional, Union
 
 from .results import ApickBinaryResult, ApickResult
 
@@ -226,6 +226,121 @@ SERVICES: Dict[str, Dict[str, Any]] = {
     "firecrawl_deep_research": {"endpoint": "/rest/v2/deep-research", "method": "POST", "json": True, "output": "json", "timeout": 200, "filename": None},
     "jina_reader_post": {"endpoint": "/rest/r", "method": "POST", "json": True, "output": "json", "timeout": 90, "filename": None},
     "jina_deep_search": {"endpoint": "/rest/deepsearch/v1/chat/completions", "method": "POST", "json": True, "output": "json", "timeout": 200, "filename": None},
+    "court_auction_appraisal": {"endpoint": "/rest/court_auction_appraisal", "method": "POST", "json": False, "output": "json", "timeout": 30, "filename": None},
+    "court_auction_appraisal_status": {"endpoint": "/rest/court_auction_appraisal/status", "method": "POST", "json": False, "output": "json", "timeout": 20, "filename": None},
+    "building_use_check": {"endpoint": "/rest/building_use_check", "method": "POST", "json": False, "output": "json", "timeout": 40, "filename": None},
+    "registry_owner_match": {"endpoint": "/rest/registry_owner_match", "method": "POST", "json": False, "output": "json", "timeout": 30, "filename": None},
+    "registry_secured_rights": {"endpoint": "/rest/registry_secured_rights", "method": "POST", "json": False, "output": "json", "timeout": 30, "filename": None},
+    "registry_restrictions": {"endpoint": "/rest/registry_restrictions", "method": "POST", "json": False, "output": "json", "timeout": 30, "filename": None},
+    "jeonse_registry_check": {"endpoint": "/rest/pkg_jeonse_registry_check", "method": "POST", "json": False, "output": "json", "timeout": 45, "filename": None},
+    "debarred_check": {"endpoint": "/rest/debarred_check", "method": "POST", "json": False, "output": "json", "timeout": 30, "filename": None},
+    "vehicle_flood_check": {"endpoint": "/rest/vehicle_flood_check", "method": "POST", "json": False, "output": "json", "timeout": 45, "filename": None},
+    "vehicle_recall_check": {"endpoint": "/rest/vehicle_recall_check", "method": "POST", "json": False, "output": "json", "timeout": 60, "filename": None},
+    "used_car_check": {"endpoint": "/rest/pkg_used_car_check", "method": "POST", "json": False, "output": "json", "timeout": 60, "filename": None},
+    "registry_trust_check": {"endpoint": "/rest/registry_trust_check", "method": "POST", "json": False, "output": "json", "timeout": 30, "filename": None},
+    "registry_shared_ownership": {"endpoint": "/rest/registry_shared_ownership", "method": "POST", "json": False, "output": "json", "timeout": 30, "filename": None},
+    "building_age_check": {"endpoint": "/rest/building_age_check", "method": "POST", "json": False, "output": "json", "timeout": 40, "filename": None},
+    "biz_active_check": {"endpoint": "/rest/biz_active_check", "method": "POST", "json": False, "output": "json", "timeout": 40, "filename": None},
+    "biz_ceo_match": {"endpoint": "/rest/biz_ceo_match", "method": "POST", "json": False, "output": "json", "timeout": 40, "filename": None},
+    "partner_onboarding_check": {"endpoint": "/rest/pkg_partner_onboarding", "method": "POST", "json": False, "output": "json", "timeout": 45, "filename": None},
+    "sale_registry_check": {"endpoint": "/rest/pkg_sale_registry_check", "method": "POST", "json": False, "output": "json", "timeout": 45, "filename": None},
+    "request_driving_license_valid": {"endpoint": "/rest/req_driving_license_valid", "method": "POST", "json": False, "output": "json", "timeout": 35, "filename": None},
+    "request_gov24_bundle": {"endpoint": "/rest/req_gov24_bundle", "method": "POST", "json": False, "output": "json", "timeout": 35, "filename": None},
+    "request_hometax_bundle": {"endpoint": "/rest/req_hometax_bundle", "method": "POST", "json": False, "output": "json", "timeout": 60, "filename": None},
+    "request_hometax_biz_bundle": {"endpoint": "/rest/req_hometax_biz_bundle", "method": "POST", "json": False, "output": "json", "timeout": 60, "filename": None},
+    "public_price": {"endpoint": "/rest/public_price", "method": "POST", "json": True, "output": "json", "timeout": 63, "filename": None},
+    "court_auction_address": {"endpoint": "/rest/court_auction_address", "method": "POST", "json": True, "output": "json", "timeout": 30, "filename": None},
+    "court_auction_estimate": {"endpoint": "/rest/court_auction_estimate", "method": "POST", "json": True, "output": "json", "timeout": 30, "filename": None},
+    "court_auction_stats": {"endpoint": "/rest/court_auction_stats", "method": "POST", "json": True, "output": "json", "timeout": 30, "filename": None},
+    "court_auction_market": {"endpoint": "/rest/court_auction_market", "method": "POST", "json": True, "output": "json", "timeout": 40, "filename": None},
+    "court_auction_rights": {"endpoint": "/rest/court_auction_rights", "method": "POST", "json": True, "output": "json", "timeout": 63, "filename": None},
+    "court_auction_report": {"endpoint": "/rest/court_auction_report", "method": "POST", "json": True, "output": "json", "timeout": 70, "filename": None},
+    "court_auction_ai": {"endpoint": "/rest/court_auction_ai", "method": "POST", "json": True, "output": "json", "timeout": 78, "filename": None},
+    "court_auction_bid_calc": {"endpoint": "/rest/court_auction_bid_calc", "method": "POST", "json": True, "output": "json", "timeout": 30, "filename": None},
+    "court_auction_batch": {"endpoint": "/rest/court_auction_batch", "method": "POST", "json": True, "output": "json", "timeout": 130, "filename": None},
+    "court_auction_brief": {"endpoint": "/rest/court_auction_brief", "method": "POST", "json": True, "output": "json", "timeout": 70, "filename": None},
+    "court_auction_recommend": {"endpoint": "/rest/court_auction_recommend", "method": "POST", "json": True, "output": "json", "timeout": 78, "filename": None},
+    "court_auction_compare": {"endpoint": "/rest/court_auction_compare", "method": "POST", "json": True, "output": "json", "timeout": 100, "filename": None},
+    "court_auction_investment": {"endpoint": "/rest/court_auction_investment", "method": "POST", "json": True, "output": "json", "timeout": 30, "filename": None},
+    "court_auction_market_report": {"endpoint": "/rest/court_auction_market_report", "method": "POST", "json": True, "output": "json", "timeout": 85, "filename": None},
+    "geocode": {"endpoint": "/rest/geocode", "method": "POST", "json": True, "output": "json", "timeout": 55, "filename": None},
+    "biz_search_marketing": {"endpoint": "/rest/biz_search_marketing", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_mobile": {"endpoint": "/rest/biz_search_mobile", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_email": {"endpoint": "/rest/biz_search_email", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_seller": {"endpoint": "/rest/biz_search_seller", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_fresh": {"endpoint": "/rest/biz_search_fresh", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_closed": {"endpoint": "/rest/biz_search_closed", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_food": {"endpoint": "/rest/biz_search_food", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_cafe": {"endpoint": "/rest/biz_search_cafe", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_medical": {"endpoint": "/rest/biz_search_medical", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_beauty": {"endpoint": "/rest/biz_search_beauty", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_academy": {"endpoint": "/rest/biz_search_academy", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_factory": {"endpoint": "/rest/biz_search_factory", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_it": {"endpoint": "/rest/biz_search_it", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_construction": {"endpoint": "/rest/biz_search_construction", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_realty": {"endpoint": "/rest/biz_search_realty", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_region": {"endpoint": "/rest/biz_search_region", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_nearby": {"endpoint": "/rest/biz_search_nearby", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_scale": {"endpoint": "/rest/biz_search_scale", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_finance": {"endpoint": "/rest/biz_search_finance", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_venture": {"endpoint": "/rest/biz_search_venture", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_procurement": {"endpoint": "/rest/biz_search_procurement", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_search_stats": {"endpoint": "/rest/biz_search_stats", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_package_lead": {"endpoint": "/rest/biz_package_lead", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_package_company": {"endpoint": "/rest/biz_package_company", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "biz_package_region": {"endpoint": "/rest/biz_package_region", "method": "POST", "json": True, "output": "json", "timeout": 33, "filename": None},
+    "vehicle_vin": {"endpoint": "/rest/vehicle_vin", "method": "POST", "json": True, "output": "json", "timeout": 30, "filename": None},
+    "vehicle_maintenance_kit": {"endpoint": "/rest/vehicle_maintenance_kit", "method": "POST", "json": True, "output": "json", "timeout": 30, "filename": None},
+    "ip_intel": {"endpoint": "/rest/ip_intel", "method": "POST", "json": True, "output": "json", "timeout": 40, "filename": None},
+    "request_family_cert_basic": {"endpoint": "/rest/req_family_cert_basic", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_family_cert_family": {"endpoint": "/rest/req_family_cert_family", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_family_cert_marriage": {"endpoint": "/rest/req_family_cert_marriage", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_family_cert_basic_detail": {"endpoint": "/rest/req_family_cert_basic_detail", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_family_cert_family_detail": {"endpoint": "/rest/req_family_cert_family_detail", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_family_cert_marriage_detail": {"endpoint": "/rest/req_family_cert_marriage_detail", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_family_cert_adoption": {"endpoint": "/rest/req_family_cert_adoption", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_family_cert_adoption_detail": {"endpoint": "/rest/req_family_cert_adoption_detail", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_family_cert_full_adoption": {"endpoint": "/rest/req_family_cert_full_adoption", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_family_cert_full_adoption_detail": {"endpoint": "/rest/req_family_cert_full_adoption_detail", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_nhis_payment_certificate": {"endpoint": "/rest/req_nhis_payment_certificate", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_withholding_submit_history": {"endpoint": "/rest/req_withholding_submit_history", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_wage_income_statement": {"endpoint": "/rest/req_wage_income_statement", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_vehicle_owner_verify": {"endpoint": "/rest/req_vehicle_owner_verify", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_immigration_fact_cert": {"endpoint": "/rest/req_immigration_fact_cert", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_nhis_bundle": {"endpoint": "/rest/req_nhis_bundle", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_family_cert_bundle": {"endpoint": "/rest/req_family_cert_bundle", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_nps_cert_bundle": {"endpoint": "/rest/req_nps_cert_bundle", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_nps_insolvency_bundle": {"endpoint": "/rest/req_nps_insolvency_bundle", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_pkg_driver_hiring_check": {"endpoint": "/rest/req_pkg_driver_hiring_check", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_pkg_career_verification": {"endpoint": "/rest/req_pkg_career_verification", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_pkg_year_end_tax_check": {"endpoint": "/rest/req_pkg_year_end_tax_check", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_pkg_personal_rehabilitation_check": {"endpoint": "/rest/req_pkg_personal_rehabilitation_check", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_pkg_business_loan_check": {"endpoint": "/rest/req_pkg_business_loan_check", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_pkg_business_closure_check": {"endpoint": "/rest/req_pkg_business_closure_check", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_pkg_rental_eligibility_check": {"endpoint": "/rest/req_pkg_rental_eligibility_check", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "request_pkg_traffic_accident_check": {"endpoint": "/rest/req_pkg_traffic_accident_check", "method": "POST", "json": True, "output": "json", "timeout": 35, "filename": None},
+    "registry_ai_analysis": {"endpoint": "/rest/registry_ai_analysis", "method": "POST", "json": True, "output": "auto", "timeout": 145, "filename": "registry_ai_report.pdf"},
+    "registry_realestate_ai": {"endpoint": "/rest/registry_realestate_ai", "method": "POST", "json": True, "output": "auto", "timeout": 240, "filename": "registry_ai_report.pdf"},
+    "court_auction_rights_ai_request": {"endpoint": "/rest/court_auction_rights_ai/request", "method": "POST", "json": True, "output": "json", "timeout": 60, "filename": None},
+    "court_auction_rights_ai_result": {"endpoint": "/rest/court_auction_rights_ai/result", "method": "POST", "json": True, "output": "auto", "timeout": 120, "filename": "court_auction_rights_ai.pdf"},
+    "court_auction_rights_ai": {"endpoint": "/rest/court_auction_rights_ai", "method": "POST", "json": True, "output": "auto", "timeout": 600, "filename": "court_auction_rights_ai.pdf"},
+    "court_auction_total_ai_request": {"endpoint": "/rest/court_auction_total_ai/request", "method": "POST", "json": True, "output": "json", "timeout": 60, "filename": None},
+    "court_auction_total_ai_result": {"endpoint": "/rest/court_auction_total_ai/result", "method": "POST", "json": True, "output": "auto", "timeout": 120, "filename": "court_auction_total_ai.pdf"},
+    "court_auction_total_ai": {"endpoint": "/rest/court_auction_total_ai", "method": "POST", "json": True, "output": "auto", "timeout": 600, "filename": "court_auction_total_ai.pdf"},
+    "dart_financial_trend": {"endpoint": "/rest/dart_financial_trend", "method": "POST", "json": True, "output": "json", "timeout": 45, "filename": None},
+    "dart_ownership": {"endpoint": "/rest/dart_ownership", "method": "POST", "json": True, "output": "json", "timeout": 45, "filename": None},
+    "dart_company_report": {"endpoint": "/rest/dart_company_report", "method": "POST", "json": True, "output": "json", "timeout": 45, "filename": None},
+    "registry_risk": {"endpoint": "/rest/registry_risk", "method": "POST", "json": True, "output": "json", "timeout": 30, "filename": None},
+    "lease_safety_check": {"endpoint": "/rest/lease_safety_check", "method": "POST", "json": True, "output": "json", "timeout": 190, "filename": None},
+    "counterparty_compliance_report": {"endpoint": "/rest/counterparty_compliance_report", "method": "POST", "json": True, "output": "json", "timeout": 190, "filename": None},
+    "naver_rank": {"endpoint": "/rest/naver_rank", "method": "POST", "json": True, "output": "json", "timeout": 100, "filename": None},
+    "job_postings": {"endpoint": "/rest/job_postings", "method": "POST", "json": True, "output": "json", "timeout": 100, "filename": None},
+    "hiring_signal": {"endpoint": "/rest/hiring_signal", "method": "POST", "json": True, "output": "json", "timeout": 115, "filename": None},
+    "used_car_price": {"endpoint": "/rest/used_car_price", "method": "POST", "json": True, "output": "json", "timeout": 115, "filename": None},
+    "car_market_trend": {"endpoint": "/rest/car_market_trend", "method": "POST", "json": True, "output": "json", "timeout": 115, "filename": None},
+    "apt_school": {"endpoint": "/rest/apt_school", "method": "POST", "json": True, "output": "json", "timeout": 100, "filename": None},
+    "commercial_zone": {"endpoint": "/rest/commercial_zone", "method": "POST", "json": True, "output": "json", "timeout": 130, "filename": None},
+    "auction_insight": {"endpoint": "/rest/auction_insight", "method": "POST", "json": True, "output": "json", "timeout": 130, "filename": None},
 }
 
 
@@ -1102,3 +1217,463 @@ class ServiceMethods:
     def jina_deep_search(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
         """POST /rest/deepsearch/v1/chat/completions"""
         return self.call("jina_deep_search", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_appraisal(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_appraisal"""
+        return self.call("court_auction_appraisal", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_appraisal_status(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_appraisal/status"""
+        return self.call("court_auction_appraisal_status", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def building_use_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/building_use_check"""
+        return self.call("building_use_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def registry_owner_match(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/registry_owner_match"""
+        return self.call("registry_owner_match", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def registry_secured_rights(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/registry_secured_rights"""
+        return self.call("registry_secured_rights", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def registry_restrictions(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/registry_restrictions"""
+        return self.call("registry_restrictions", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def jeonse_registry_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/pkg_jeonse_registry_check"""
+        return self.call("jeonse_registry_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def debarred_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/debarred_check"""
+        return self.call("debarred_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def vehicle_flood_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/vehicle_flood_check"""
+        return self.call("vehicle_flood_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def vehicle_recall_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/vehicle_recall_check"""
+        return self.call("vehicle_recall_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def used_car_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/pkg_used_car_check"""
+        return self.call("used_car_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def registry_trust_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/registry_trust_check"""
+        return self.call("registry_trust_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def registry_shared_ownership(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/registry_shared_ownership"""
+        return self.call("registry_shared_ownership", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def building_age_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/building_age_check"""
+        return self.call("building_age_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_active_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_active_check"""
+        return self.call("biz_active_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_ceo_match(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_ceo_match"""
+        return self.call("biz_ceo_match", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def partner_onboarding_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/pkg_partner_onboarding"""
+        return self.call("partner_onboarding_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def sale_registry_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/pkg_sale_registry_check"""
+        return self.call("sale_registry_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_driving_license_valid(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_driving_license_valid"""
+        return self.call("request_driving_license_valid", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_gov24_bundle(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_gov24_bundle"""
+        return self.call("request_gov24_bundle", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_hometax_bundle(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_hometax_bundle"""
+        return self.call("request_hometax_bundle", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_hometax_biz_bundle(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_hometax_biz_bundle"""
+        return self.call("request_hometax_biz_bundle", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def public_price(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/public_price"""
+        return self.call("public_price", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_address(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_address"""
+        return self.call("court_auction_address", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_estimate(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_estimate"""
+        return self.call("court_auction_estimate", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_stats(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_stats"""
+        return self.call("court_auction_stats", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_market(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_market"""
+        return self.call("court_auction_market", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_rights(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_rights"""
+        return self.call("court_auction_rights", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_report(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_report"""
+        return self.call("court_auction_report", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_ai(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_ai"""
+        return self.call("court_auction_ai", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_bid_calc(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_bid_calc"""
+        return self.call("court_auction_bid_calc", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_batch(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_batch"""
+        return self.call("court_auction_batch", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_brief(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_brief"""
+        return self.call("court_auction_brief", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_recommend(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_recommend"""
+        return self.call("court_auction_recommend", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_compare(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_compare"""
+        return self.call("court_auction_compare", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_investment(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_investment"""
+        return self.call("court_auction_investment", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_market_report(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_market_report"""
+        return self.call("court_auction_market_report", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def geocode(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/geocode"""
+        return self.call("geocode", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_marketing(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_marketing"""
+        return self.call("biz_search_marketing", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_mobile(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_mobile"""
+        return self.call("biz_search_mobile", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_email(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_email"""
+        return self.call("biz_search_email", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_seller(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_seller"""
+        return self.call("biz_search_seller", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_fresh(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_fresh"""
+        return self.call("biz_search_fresh", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_closed(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_closed"""
+        return self.call("biz_search_closed", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_food(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_food"""
+        return self.call("biz_search_food", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_cafe(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_cafe"""
+        return self.call("biz_search_cafe", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_medical(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_medical"""
+        return self.call("biz_search_medical", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_beauty(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_beauty"""
+        return self.call("biz_search_beauty", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_academy(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_academy"""
+        return self.call("biz_search_academy", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_factory(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_factory"""
+        return self.call("biz_search_factory", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_it(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_it"""
+        return self.call("biz_search_it", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_construction(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_construction"""
+        return self.call("biz_search_construction", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_realty(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_realty"""
+        return self.call("biz_search_realty", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_region(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_region"""
+        return self.call("biz_search_region", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_nearby(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_nearby"""
+        return self.call("biz_search_nearby", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_scale(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_scale"""
+        return self.call("biz_search_scale", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_finance(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_finance"""
+        return self.call("biz_search_finance", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_venture(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_venture"""
+        return self.call("biz_search_venture", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_procurement(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_procurement"""
+        return self.call("biz_search_procurement", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_search_stats(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_search_stats"""
+        return self.call("biz_search_stats", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_package_lead(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_package_lead"""
+        return self.call("biz_package_lead", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_package_company(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_package_company"""
+        return self.call("biz_package_company", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def biz_package_region(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/biz_package_region"""
+        return self.call("biz_package_region", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def vehicle_vin(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/vehicle_vin"""
+        return self.call("vehicle_vin", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def vehicle_maintenance_kit(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/vehicle_maintenance_kit"""
+        return self.call("vehicle_maintenance_kit", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def ip_intel(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/ip_intel"""
+        return self.call("ip_intel", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_basic(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_basic"""
+        return self.call("request_family_cert_basic", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_family(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_family"""
+        return self.call("request_family_cert_family", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_marriage(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_marriage"""
+        return self.call("request_family_cert_marriage", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_basic_detail(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_basic_detail"""
+        return self.call("request_family_cert_basic_detail", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_family_detail(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_family_detail"""
+        return self.call("request_family_cert_family_detail", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_marriage_detail(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_marriage_detail"""
+        return self.call("request_family_cert_marriage_detail", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_adoption(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_adoption"""
+        return self.call("request_family_cert_adoption", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_adoption_detail(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_adoption_detail"""
+        return self.call("request_family_cert_adoption_detail", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_full_adoption(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_full_adoption"""
+        return self.call("request_family_cert_full_adoption", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_full_adoption_detail(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_full_adoption_detail"""
+        return self.call("request_family_cert_full_adoption_detail", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_nhis_payment_certificate(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_nhis_payment_certificate"""
+        return self.call("request_nhis_payment_certificate", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_withholding_submit_history(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_withholding_submit_history"""
+        return self.call("request_withholding_submit_history", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_wage_income_statement(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_wage_income_statement"""
+        return self.call("request_wage_income_statement", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_vehicle_owner_verify(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_vehicle_owner_verify"""
+        return self.call("request_vehicle_owner_verify", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_immigration_fact_cert(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_immigration_fact_cert"""
+        return self.call("request_immigration_fact_cert", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_nhis_bundle(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_nhis_bundle"""
+        return self.call("request_nhis_bundle", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_family_cert_bundle(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_family_cert_bundle"""
+        return self.call("request_family_cert_bundle", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_nps_cert_bundle(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_nps_cert_bundle"""
+        return self.call("request_nps_cert_bundle", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_nps_insolvency_bundle(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_nps_insolvency_bundle"""
+        return self.call("request_nps_insolvency_bundle", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_pkg_driver_hiring_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_pkg_driver_hiring_check"""
+        return self.call("request_pkg_driver_hiring_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_pkg_career_verification(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_pkg_career_verification"""
+        return self.call("request_pkg_career_verification", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_pkg_year_end_tax_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_pkg_year_end_tax_check"""
+        return self.call("request_pkg_year_end_tax_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_pkg_personal_rehabilitation_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_pkg_personal_rehabilitation_check"""
+        return self.call("request_pkg_personal_rehabilitation_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_pkg_business_loan_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_pkg_business_loan_check"""
+        return self.call("request_pkg_business_loan_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_pkg_business_closure_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_pkg_business_closure_check"""
+        return self.call("request_pkg_business_closure_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_pkg_rental_eligibility_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_pkg_rental_eligibility_check"""
+        return self.call("request_pkg_rental_eligibility_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def request_pkg_traffic_accident_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/req_pkg_traffic_accident_check"""
+        return self.call("request_pkg_traffic_accident_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def registry_ai_analysis(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> Union[ApickResult, ApickBinaryResult]:
+        """POST /rest/registry_ai_analysis"""
+        return self.call("registry_ai_analysis", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def registry_realestate_ai(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> Union[ApickResult, ApickBinaryResult]:
+        """POST /rest/registry_realestate_ai"""
+        return self.call("registry_realestate_ai", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_rights_ai_request(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_rights_ai/request"""
+        return self.call("court_auction_rights_ai_request", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_rights_ai_result(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> Union[ApickResult, ApickBinaryResult]:
+        """POST /rest/court_auction_rights_ai/result"""
+        return self.call("court_auction_rights_ai_result", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_rights_ai(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> Union[ApickResult, ApickBinaryResult]:
+        """POST /rest/court_auction_rights_ai"""
+        return self.call("court_auction_rights_ai", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_total_ai_request(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/court_auction_total_ai/request"""
+        return self.call("court_auction_total_ai_request", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_total_ai_result(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> Union[ApickResult, ApickBinaryResult]:
+        """POST /rest/court_auction_total_ai/result"""
+        return self.call("court_auction_total_ai_result", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def court_auction_total_ai(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> Union[ApickResult, ApickBinaryResult]:
+        """POST /rest/court_auction_total_ai"""
+        return self.call("court_auction_total_ai", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def dart_financial_trend(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/dart_financial_trend"""
+        return self.call("dart_financial_trend", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def dart_ownership(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/dart_ownership"""
+        return self.call("dart_ownership", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def dart_company_report(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/dart_company_report"""
+        return self.call("dart_company_report", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def registry_risk(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/registry_risk"""
+        return self.call("registry_risk", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def lease_safety_check(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/lease_safety_check"""
+        return self.call("lease_safety_check", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def counterparty_compliance_report(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/counterparty_compliance_report"""
+        return self.call("counterparty_compliance_report", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def naver_rank(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/naver_rank"""
+        return self.call("naver_rank", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def job_postings(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/job_postings"""
+        return self.call("job_postings", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def hiring_signal(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/hiring_signal"""
+        return self.call("hiring_signal", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def used_car_price(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/used_car_price"""
+        return self.call("used_car_price", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def car_market_trend(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/car_market_trend"""
+        return self.call("car_market_trend", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def apt_school(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/apt_school"""
+        return self.call("apt_school", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def commercial_zone(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/commercial_zone"""
+        return self.call("commercial_zone", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def auction_insight(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """POST /rest/auction_insight"""
+        return self.call("auction_insight", params, idempotency_key=idempotency_key, timeout=timeout, **fields)

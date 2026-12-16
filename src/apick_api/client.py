@@ -173,8 +173,8 @@ class ApickClient(ServiceMethods):
             raise ValueError("method must be GET or POST.")
         if not _PATH.match(path) or ".." in path or "//" in path:
             raise ValueError("path must look like /rest/<name>.")
-        if output not in ("json", "binary"):
-            raise ValueError("output must be 'json' or 'binary'.")
+        if output not in ("json", "binary", "auto"):
+            raise ValueError("output must be 'json', 'binary' or 'auto'.")
         payload: Dict[str, Any] = dict(params or {})
         payload.update(fields)
         return self._execute(
@@ -198,7 +198,7 @@ class ApickClient(ServiceMethods):
         idempotency_key: Optional[str],
     ) -> Union[ApickResult, ApickBinaryResult]:
         headers = {
-            "Accept": "*/*" if output == "binary" else "application/json",
+            "Accept": "*/*" if output in ("binary", "auto") else "application/json",
             "Authorization": "Bearer " + self._api_key,
             "User-Agent": _USER_AGENT,
         }
@@ -248,7 +248,8 @@ class ApickClient(ServiceMethods):
         is_json = "application/json" in content_type or "+json" in content_type
         ok = 200 <= status < 300
 
-        if output == "binary" and not is_json and ok:
+        # auto: 파일이면 ApickBinaryResult, JSON 이면 일반 결과 / auto: file -> ApickBinaryResult, JSON -> ApickResult
+        if output in ("binary", "auto") and not is_json and ok:
             meta = ApickMeta(cost=_number(headers.get("cost")), duration_ms=_number(headers.get("ms")))
             return ApickBinaryResult(
                 content=raw,

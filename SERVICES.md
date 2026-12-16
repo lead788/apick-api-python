@@ -222,3 +222,118 @@ Generated file. See the [APICK developer guide](https://apick.app/dev_guide) for
 | `firecrawl_deep_research` | POST (JSON) | `/rest/v2/deep-research` | JSON |
 | `jina_reader_post` | POST (JSON) | `/rest/r` | JSON |
 | `jina_deep_search` | POST (JSON) | `/rest/deepsearch/v1/chat/completions` | JSON |
+| `court_auction_appraisal` | POST | `/rest/court_auction_appraisal` | JSON |
+| `court_auction_appraisal_status` | POST | `/rest/court_auction_appraisal/status` | JSON |
+| `building_use_check` | POST | `/rest/building_use_check` | JSON |
+| `registry_owner_match` | POST | `/rest/registry_owner_match` | JSON |
+| `registry_secured_rights` | POST | `/rest/registry_secured_rights` | JSON |
+| `registry_restrictions` | POST | `/rest/registry_restrictions` | JSON |
+| `jeonse_registry_check` | POST | `/rest/pkg_jeonse_registry_check` | JSON |
+| `debarred_check` | POST | `/rest/debarred_check` | JSON |
+| `vehicle_flood_check` | POST | `/rest/vehicle_flood_check` | JSON |
+| `vehicle_recall_check` | POST | `/rest/vehicle_recall_check` | JSON |
+| `used_car_check` | POST | `/rest/pkg_used_car_check` | JSON |
+| `registry_trust_check` | POST | `/rest/registry_trust_check` | JSON |
+| `registry_shared_ownership` | POST | `/rest/registry_shared_ownership` | JSON |
+| `building_age_check` | POST | `/rest/building_age_check` | JSON |
+| `biz_active_check` | POST | `/rest/biz_active_check` | JSON |
+| `biz_ceo_match` | POST | `/rest/biz_ceo_match` | JSON |
+| `partner_onboarding_check` | POST | `/rest/pkg_partner_onboarding` | JSON |
+| `sale_registry_check` | POST | `/rest/pkg_sale_registry_check` | JSON |
+| `request_driving_license_valid` | POST | `/rest/req_driving_license_valid` | JSON |
+| `request_gov24_bundle` | POST | `/rest/req_gov24_bundle` | JSON |
+| `request_hometax_bundle` | POST | `/rest/req_hometax_bundle` | JSON |
+| `request_hometax_biz_bundle` | POST | `/rest/req_hometax_biz_bundle` | JSON |
+| `public_price` | POST (JSON) | `/rest/public_price` | JSON |
+| `court_auction_address` | POST (JSON) | `/rest/court_auction_address` | JSON |
+| `court_auction_estimate` | POST (JSON) | `/rest/court_auction_estimate` | JSON |
+| `court_auction_stats` | POST (JSON) | `/rest/court_auction_stats` | JSON |
+| `court_auction_market` | POST (JSON) | `/rest/court_auction_market` | JSON |
+| `court_auction_rights` | POST (JSON) | `/rest/court_auction_rights` | JSON |
+| `court_auction_report` | POST (JSON) | `/rest/court_auction_report` | JSON |
+| `court_auction_ai` | POST (JSON) | `/rest/court_auction_ai` | JSON |
+| `court_auction_bid_calc` | POST (JSON) | `/rest/court_auction_bid_calc` | JSON |
+| `court_auction_batch` | POST (JSON) | `/rest/court_auction_batch` | JSON |
+| `court_auction_brief` | POST (JSON) | `/rest/court_auction_brief` | JSON |
+| `court_auction_recommend` | POST (JSON) | `/rest/court_auction_recommend` | JSON |
+| `court_auction_compare` | POST (JSON) | `/rest/court_auction_compare` | JSON |
+| `court_auction_investment` | POST (JSON) | `/rest/court_auction_investment` | JSON |
+| `court_auction_market_report` | POST (JSON) | `/rest/court_auction_market_report` | JSON |
+| `geocode` | POST (JSON) | `/rest/geocode` | JSON |
+| `biz_search_marketing` | POST (JSON) | `/rest/biz_search_marketing` | JSON |
+| `biz_search_mobile` | POST (JSON) | `/rest/biz_search_mobile` | JSON |
+| `biz_search_email` | POST (JSON) | `/rest/biz_search_email` | JSON |
+| `biz_search_seller` | POST (JSON) | `/rest/biz_search_seller` | JSON |
+| `biz_search_fresh` | POST (JSON) | `/rest/biz_search_fresh` | JSON |
+| `biz_search_closed` | POST (JSON) | `/rest/biz_search_closed` | JSON |
+| `biz_search_food` | POST (JSON) | `/rest/biz_search_food` | JSON |
+| `biz_search_cafe` | POST (JSON) | `/rest/biz_search_cafe` | JSON |
+| `biz_search_medical` | POST (JSON) | `/rest/biz_search_medical` | JSON |
+| `biz_search_beauty` | POST (JSON) | `/rest/biz_search_beauty` | JSON |
+| `biz_search_academy` | POST (JSON) | `/rest/biz_search_academy` | JSON |
+| `biz_search_factory` | POST (JSON) | `/rest/biz_search_factory` | JSON |
+| `biz_search_it` | POST (JSON) | `/rest/biz_search_it` | JSON |
+| `biz_search_construction` | POST (JSON) | `/rest/biz_search_construction` | JSON |
+| `biz_search_realty` | POST (JSON) | `/rest/biz_search_realty` | JSON |
+| `biz_search_region` | POST (JSON) | `/rest/biz_search_region` | JSON |
+| `biz_search_nearby` | POST (JSON) | `/rest/biz_search_nearby` | JSON |
+| `biz_search_scale` | POST (JSON) | `/rest/biz_search_scale` | JSON |
+| `biz_search_finance` | POST (JSON) | `/rest/biz_search_finance` | JSON |
+| `biz_search_venture` | POST (JSON) | `/rest/biz_search_venture` | JSON |
+| `biz_search_procurement` | POST (JSON) | `/rest/biz_search_procurement` | JSON |
+| `biz_search_stats` | POST (JSON) | `/rest/biz_search_stats` | JSON |
+| `biz_package_lead` | POST (JSON) | `/rest/biz_package_lead` | JSON |
+| `biz_package_company` | POST (JSON) | `/rest/biz_package_company` | JSON |
+| `biz_package_region` | POST (JSON) | `/rest/biz_package_region` | JSON |
+| `vehicle_vin` | POST (JSON) | `/rest/vehicle_vin` | JSON |
+| `vehicle_maintenance_kit` | POST (JSON) | `/rest/vehicle_maintenance_kit` | JSON |
+| `ip_intel` | POST (JSON) | `/rest/ip_intel` | JSON |
+| `request_family_cert_basic` | POST (JSON) | `/rest/req_family_cert_basic` | JSON |
+| `request_family_cert_family` | POST (JSON) | `/rest/req_family_cert_family` | JSON |
+| `request_family_cert_marriage` | POST (JSON) | `/rest/req_family_cert_marriage` | JSON |
+| `request_family_cert_basic_detail` | POST (JSON) | `/rest/req_family_cert_basic_detail` | JSON |
+| `request_family_cert_family_detail` | POST (JSON) | `/rest/req_family_cert_family_detail` | JSON |
+| `request_family_cert_marriage_detail` | POST (JSON) | `/rest/req_family_cert_marriage_detail` | JSON |
+| `request_family_cert_adoption` | POST (JSON) | `/rest/req_family_cert_adoption` | JSON |
+| `request_family_cert_adoption_detail` | POST (JSON) | `/rest/req_family_cert_adoption_detail` | JSON |
+| `request_family_cert_full_adoption` | POST (JSON) | `/rest/req_family_cert_full_adoption` | JSON |
+| `request_family_cert_full_adoption_detail` | POST (JSON) | `/rest/req_family_cert_full_adoption_detail` | JSON |
+| `request_nhis_payment_certificate` | POST (JSON) | `/rest/req_nhis_payment_certificate` | JSON |
+| `request_withholding_submit_history` | POST (JSON) | `/rest/req_withholding_submit_history` | JSON |
+| `request_wage_income_statement` | POST (JSON) | `/rest/req_wage_income_statement` | JSON |
+| `request_vehicle_owner_verify` | POST (JSON) | `/rest/req_vehicle_owner_verify` | JSON |
+| `request_immigration_fact_cert` | POST (JSON) | `/rest/req_immigration_fact_cert` | JSON |
+| `request_nhis_bundle` | POST (JSON) | `/rest/req_nhis_bundle` | JSON |
+| `request_family_cert_bundle` | POST (JSON) | `/rest/req_family_cert_bundle` | JSON |
+| `request_nps_cert_bundle` | POST (JSON) | `/rest/req_nps_cert_bundle` | JSON |
+| `request_nps_insolvency_bundle` | POST (JSON) | `/rest/req_nps_insolvency_bundle` | JSON |
+| `request_pkg_driver_hiring_check` | POST (JSON) | `/rest/req_pkg_driver_hiring_check` | JSON |
+| `request_pkg_career_verification` | POST (JSON) | `/rest/req_pkg_career_verification` | JSON |
+| `request_pkg_year_end_tax_check` | POST (JSON) | `/rest/req_pkg_year_end_tax_check` | JSON |
+| `request_pkg_personal_rehabilitation_check` | POST (JSON) | `/rest/req_pkg_personal_rehabilitation_check` | JSON |
+| `request_pkg_business_loan_check` | POST (JSON) | `/rest/req_pkg_business_loan_check` | JSON |
+| `request_pkg_business_closure_check` | POST (JSON) | `/rest/req_pkg_business_closure_check` | JSON |
+| `request_pkg_rental_eligibility_check` | POST (JSON) | `/rest/req_pkg_rental_eligibility_check` | JSON |
+| `request_pkg_traffic_accident_check` | POST (JSON) | `/rest/req_pkg_traffic_accident_check` | JSON |
+| `registry_ai_analysis` | POST (JSON) | `/rest/registry_ai_analysis` | JSON 또는 파일 / JSON or file |
+| `registry_realestate_ai` | POST (JSON) | `/rest/registry_realestate_ai` | JSON 또는 파일 / JSON or file |
+| `court_auction_rights_ai_request` | POST (JSON) | `/rest/court_auction_rights_ai/request` | JSON |
+| `court_auction_rights_ai_result` | POST (JSON) | `/rest/court_auction_rights_ai/result` | JSON 또는 파일 / JSON or file |
+| `court_auction_rights_ai` | POST (JSON) | `/rest/court_auction_rights_ai` | JSON 또는 파일 / JSON or file |
+| `court_auction_total_ai_request` | POST (JSON) | `/rest/court_auction_total_ai/request` | JSON |
+| `court_auction_total_ai_result` | POST (JSON) | `/rest/court_auction_total_ai/result` | JSON 또는 파일 / JSON or file |
+| `court_auction_total_ai` | POST (JSON) | `/rest/court_auction_total_ai` | JSON 또는 파일 / JSON or file |
+| `dart_financial_trend` | POST (JSON) | `/rest/dart_financial_trend` | JSON |
+| `dart_ownership` | POST (JSON) | `/rest/dart_ownership` | JSON |
+| `dart_company_report` | POST (JSON) | `/rest/dart_company_report` | JSON |
+| `registry_risk` | POST (JSON) | `/rest/registry_risk` | JSON |
+| `lease_safety_check` | POST (JSON) | `/rest/lease_safety_check` | JSON |
+| `counterparty_compliance_report` | POST (JSON) | `/rest/counterparty_compliance_report` | JSON |
+| `naver_rank` | POST (JSON) | `/rest/naver_rank` | JSON |
+| `job_postings` | POST (JSON) | `/rest/job_postings` | JSON |
+| `hiring_signal` | POST (JSON) | `/rest/hiring_signal` | JSON |
+| `used_car_price` | POST (JSON) | `/rest/used_car_price` | JSON |
+| `car_market_trend` | POST (JSON) | `/rest/car_market_trend` | JSON |
+| `apt_school` | POST (JSON) | `/rest/apt_school` | JSON |
+| `commercial_zone` | POST (JSON) | `/rest/commercial_zone` | JSON |
+| `auction_insight` | POST (JSON) | `/rest/auction_insight` | JSON |

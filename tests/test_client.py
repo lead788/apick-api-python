@@ -47,6 +47,10 @@ class Handler(BaseHTTPRequestHandler):
             return self._reply(200, b"%PDF-1.4 fake", "application/pdf", {"Content-Disposition": 'attachment; filename="a.pdf"', "cost": "30"})
         if path == "/rest/preparing_case":
             return self._reply(200, {"data": {"pdf": "preparing", "job_id": "job1"}})
+        if path == "/rest/registry_realestate_ai":
+            return self._reply(200, b"%PDF-1.4 report", "application/pdf", {"Content-Disposition": 'attachment; filename="report.pdf"'})
+        if path == "/rest/court_auction_total_ai/result":
+            return self._reply(202, {"data": {"job_id": "a" * 32, "status": "waiting", "estimate_seconds": 60}, "api": {"success": True, "cost": 0}})
         if path == "/rest/bad_json":
             return self._reply(200, b"<html>", "text/html")
         if path == "/rest/limited":
@@ -80,6 +84,24 @@ class ClientTests(unittest.TestCase):
         self.assertEqual(sent["headers"]["Authorization"], "Bearer " + KEY)
         self.assertTrue(sent["headers"]["Content-Type"].startswith("application/json"))
         self.assertEqual(json.loads(sent["body"]), {"url": "https://example.com"})
+
+    def test_auto_output_returns_file_or_json(self):
+        report = self.client.registry_realestate_ai(format="pdf")
+        self.assertIsInstance(report, ApickBinaryResult)
+        self.assertEqual(report.filename, "report.pdf")
+        self.assertEqual(Handler.seen[0]["headers"]["Accept"], "*/*")
+        waiting = self.client.court_auction_total_ai_result(job_id="a" * 32)
+        self.assertIsInstance(waiting, ApickResult)
+        self.assertEqual(waiting.data["status"], "waiting")
+        self.assertEqual(waiting.meta.cost, 0)
+
+    def test_court_auction_rights_bundle_endpoints(self):
+        self.client.court_auction_total_ai_request(court="가상지방법원", case_no="2099타경1234", item_no=1)
+        self.client.court_auction_rights_ai(court="가상지방법원", case_no="2099타경1234", item_no=1, registry_job_ids=["b" * 32])
+        self.client.dart_ownership(corp_name="가상회사")
+        self.assertEqual([s["path"] for s in Handler.seen], ["/rest/court_auction_total_ai/request", "/rest/court_auction_rights_ai", "/rest/dart_ownership"])
+        self.assertNotIn("biz_search_pro", SERVICES)
+        self.assertEqual(SERVICES["court_auction_total_ai"]["timeout"], 600)
 
     def test_form_service_sends_multipart_with_nested_fields(self):
         result = self.client.business_details(biz_no="4398700761", options={"a": [1, True]})

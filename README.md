@@ -6,8 +6,8 @@
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-사업자·신분증·OCR·계좌·택배·부동산·차량·웹 데이터(페이지 Markdown, 검색, 크롤, llms.txt, 딥 리서치) 등 217개 호출을 메서드로 제공합니다. 외부 패키지 없이 표준 라이브러리만 씁니다.
-217 service methods, standard library only: business lookup, ID checks, OCR, parcel tracking, web data (page → Markdown, search, crawl, llms.txt, deep research) and more.
+사업자·신분증·OCR·계좌·택배·부동산·차량·웹 데이터(페이지 Markdown, 검색, 크롤, llms.txt, 딥 리서치) 등 332개 호출을 메서드로 제공합니다. 외부 패키지 없이 표준 라이브러리만 씁니다.
+332 service methods, standard library only: business lookup, ID checks, OCR, parcel tracking, web data (page → Markdown, search, crawl, llms.txt, deep research) and more.
 
 ## 설치 / Install
 
@@ -63,6 +63,25 @@ Put REST fields whose names clash with client options (`timeout`, `idempotency_k
 pdf = client.court_auction_job_file(job_id="...")   # 파일을 돌려주는 메서드는 ApickBinaryResult 를 반환 / file methods return ApickBinaryResult
 pdf.save("result.pdf")                              # content, content_type, filename, meta
 ```
+
+### 경매 물건 권리분석 / Court auction rights analysis
+
+```python
+import time
+
+# 비동기: 요청 → job_id → 결과(준비 중이면 HTTP 202·0P, 같은 작업 재조회 0P)
+job = client.court_auction_total_ai_request(court="수원지방법원", case_no="2024타경50731", item_no=1, idempotency_key="my-order-0001")
+res = client.court_auction_total_ai_result(job_id=job.data["job_id"])
+while res.data.get("status") in ("waiting", "analyzing"):
+    time.sleep(30)
+    res = client.court_auction_total_ai_result(job_id=job.data["job_id"])
+
+# 동기: 서버가 요청·결과를 이어 부르며 최대 9분 기다립니다(넘으면 202 와 job_id)
+done = client.court_auction_total_ai(court="수원지방법원", case_no="2024타경50731", item_no=1)
+```
+
+등기부를 이미 받았다면 `court_auction_rights_ai_request` · `court_auction_rights_ai_result` · `court_auction_rights_ai` 에 `registry_job_ids` 또는 `documents` 를 넣습니다(등기 수수료 없음). 형식을 고르는 상품(`registry_realestate_ai` 등)은 PDF 를 고르면 `ApickBinaryResult`, JSON 이면 `ApickResult` 를 돌려줍니다.
+If you already have the registry documents, use the `court_auction_rights_ai_*` methods. Products with a selectable format return `ApickBinaryResult` for files and `ApickResult` for JSON.
 
 `request()` 는 `/rest/` 아래 경로만 허용합니다 / `request()` only accepts `/rest/...` paths.
 

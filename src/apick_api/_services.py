@@ -54,8 +54,8 @@ SERVICES: Dict[str, Dict[str, Any]] = {
     "court_auction_photos": {"endpoint": "/rest/court_auction_photos", "method": "POST", "json": False, "output": "json", "timeout": 30, "filename": None},
     "court_auction_docs": {"endpoint": "/rest/court_auction_docs", "method": "POST", "json": False, "output": "json", "timeout": 30, "filename": None},
     "court_auction_docs_status": {"endpoint": "/rest/court_auction_docs/status", "method": "POST", "json": False, "output": "json", "timeout": 20, "filename": None},
-    "court_auction_job": {"endpoint": "/rest/court_auction_jobs", "method": "GET", "json": False, "output": "json", "timeout": 20, "filename": None},
-    "court_auction_job_file": {"endpoint": "/rest/court_auction_jobs", "method": "GET", "json": False, "output": "binary", "timeout": 120, "filename": "court_auction_file"},
+    "court_auction_job": {"endpoint": "/rest/court_auction_jobs/{jobId}", "method": "GET", "json": False, "output": "json", "timeout": 20, "filename": None},
+    "court_auction_job_file": {"endpoint": "/rest/court_auction_jobs/{jobId}/file", "method": "GET", "json": False, "output": "binary", "timeout": 120, "filename": "court_auction_file"},
     "bid_notice": {"endpoint": "/rest/bid_notice", "method": "POST", "json": False, "output": "json", "timeout": 45, "filename": None},
     "bid_award": {"endpoint": "/rest/bid_award", "method": "POST", "json": False, "output": "json", "timeout": 45, "filename": None},
     "dart_disclosure": {"endpoint": "/rest/dart_disclosure", "method": "POST", "json": False, "output": "json", "timeout": 30, "filename": None},
@@ -740,6 +740,8 @@ SERVICES: Dict[str, Dict[str, Any]] = {
     "llm_chat": {"endpoint": "/rest/llm/chat", "method": "POST", "json": False, "output": "json", "timeout": 620, "filename": None},
     "llm_sessions": {"endpoint": "/rest/llm/sessions/create", "method": "POST", "json": False, "output": "json", "timeout": 35, "filename": None},
     "text_pronunciation": {"endpoint": "/rest/llm/text_pronunciation", "method": "POST", "json": False, "output": "json", "timeout": 140, "filename": None},
+    "image_batch_status": {"endpoint": "/rest/image-generation/jobs/{job_id}", "method": "GET", "json": False, "output": "json", "timeout": 35, "filename": None},
+    "image_batch_result": {"endpoint": "/rest/image-generation/jobs/{job_id}/images/{index}", "method": "GET", "json": False, "output": "auto", "timeout": 35, "filename": "image_batch_result"},
 }
 
 
@@ -930,11 +932,11 @@ class ServiceMethods:
         return self.call("court_auction_docs_status", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
 
     def court_auction_job(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
-        """GET /rest/court_auction_jobs"""
+        """GET /rest/court_auction_jobs/{jobId}"""
         return self.call("court_auction_job", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
 
     def court_auction_job_file(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickBinaryResult:
-        """GET /rest/court_auction_jobs"""
+        """GET /rest/court_auction_jobs/{jobId}/file"""
         return self.call("court_auction_job_file", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
 
     def bid_notice(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
@@ -3672,3 +3674,11 @@ class ServiceMethods:
     def text_pronunciation(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
         """POST /rest/llm/text_pronunciation"""
         return self.call("text_pronunciation", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def image_batch_status(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> ApickResult:
+        """GET /rest/image-generation/jobs/{job_id}"""
+        return self.call("image_batch_status", params, idempotency_key=idempotency_key, timeout=timeout, **fields)
+
+    def image_batch_result(self, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None, **fields: Any) -> Union[ApickResult, ApickBinaryResult]:
+        """GET /rest/image-generation/jobs/{job_id}/images/{index}"""
+        return self.call("image_batch_result", params, idempotency_key=idempotency_key, timeout=timeout, **fields)

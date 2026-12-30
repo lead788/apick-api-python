@@ -50,8 +50,8 @@ Generated file. See the [APICK developer guide](https://apick.app/dev_guide) for
 | `court_auction_photos` | POST | `/rest/court_auction_photos` | JSON |
 | `court_auction_docs` | POST | `/rest/court_auction_docs` | JSON |
 | `court_auction_docs_status` | POST | `/rest/court_auction_docs/status` | JSON |
-| `court_auction_job` | GET | `/rest/court_auction_jobs` | JSON |
-| `court_auction_job_file` | GET | `/rest/court_auction_jobs` | 파일 / file |
+| `court_auction_job` | GET | `/rest/court_auction_jobs/{jobId}` | JSON |
+| `court_auction_job_file` | GET | `/rest/court_auction_jobs/{jobId}/file` | 파일 / file |
 | `bid_notice` | POST | `/rest/bid_notice` | JSON |
 | `bid_award` | POST | `/rest/bid_award` | JSON |
 | `dart_disclosure` | POST | `/rest/dart_disclosure` | JSON |
@@ -736,3 +736,5 @@ Generated file. See the [APICK developer guide](https://apick.app/dev_guide) for
 | `llm_chat` | POST | `/rest/llm/chat` | JSON |
 | `llm_sessions` | POST | `/rest/llm/sessions/create` | JSON |
 | `text_pronunciation` | POST | `/rest/llm/text_pronunciation` | JSON |
+| `image_batch_status` | GET | `/rest/image-generation/jobs/{job_id}` | JSON |
+| `image_batch_result` | GET | `/rest/image-generation/jobs/{job_id}/images/{index}` | JSON 또는 파일 / JSON or file |

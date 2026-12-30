@@ -207,6 +207,13 @@ class ApickClient(ServiceMethods):
                 raise ValueError("idempotency_key must be at most 128 characters.")
             headers["X-Idempotency-Key"] = idempotency_key
 
+        for name in re.findall(r"\{([A-Za-z0-9_]+)\}", endpoint):
+            payload = dict(payload)
+            value = str(payload.pop(name, ""))
+            if not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", value):
+                raise ValueError(name + " is required and must be a plain identifier.")
+            endpoint = endpoint.replace("{" + name + "}", value)
+
         url = self._base_url + endpoint
         body: Optional[bytes] = None
         if method == "GET":

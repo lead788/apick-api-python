@@ -116,7 +116,7 @@ class ClientTests(unittest.TestCase):
 
     def test_get_service_uses_query_string(self):
         client = ApickClient(KEY, base_url=self.url)
-        name = next(n for n, d in SERVICES.items() if d["method"] == "GET")
+        name = next(n for n, d in SERVICES.items() if d["method"] == "GET" and "{" not in d["endpoint"])
         client.call(name, job_id="abc 1")
         self.assertEqual(Handler.seen[0]["method"], "GET")
         self.assertIn("job_id=abc+1", Handler.seen[0]["path"])

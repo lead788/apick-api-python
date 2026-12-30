@@ -337,3 +337,402 @@ Generated file. See the [APICK developer guide](https://apick.app/dev_guide) for
 | `apt_school` | POST (JSON) | `/rest/apt_school` | JSON |
 | `commercial_zone` | POST (JSON) | `/rest/commercial_zone` | JSON |
 | `auction_insight` | POST (JSON) | `/rest/auction_insight` | JSON |
+| `registry_pdf_parse` | POST | `/rest/registry_pdf_parse` | JSON |
+| `biz_bulk_match` | POST (JSON) | `/rest/biz_bulk_match` | JSON |
+| `biz_address_history` | POST (JSON) | `/rest/biz_address_history` | JSON |
+| `biz_workforce` | POST (JSON) | `/rest/biz_workforce` | JSON |
+| `biz_bid_profile` | POST (JSON) | `/rest/biz_bid_profile` | JSON |
+| `biz_change_feed` | POST (JSON) | `/rest/biz_change_feed` | JSON |
+| `biz_data_file` | POST (JSON) | `/rest/biz_data_file` | JSON |
+| `request_pkg_healthcare_check` | POST (JSON) | `/rest/req_pkg_healthcare_check` | JSON |
+| `request_pkg_vat_filing_check` | POST (JSON) | `/rest/req_pkg_vat_filing_check` | JSON |
+| `request_pkg_franchise_sales_check` | POST (JSON) | `/rest/req_pkg_franchise_sales_check` | JSON |
+| `request_pkg_counterparty_docs_check` | POST (JSON) | `/rest/req_pkg_counterparty_docs_check` | JSON |
+| `vehicle_total_check` | POST (JSON) | `/rest/pkg_vehicle_total_check` | JSON |
+| `realestate_total_check` | POST (JSON) | `/rest/pkg_realestate_total_check` | JSON |
+| `threat_ip_check` | POST (JSON) | `/rest/threat_ip_check` | JSON |
+| `threat_wallet_check` | POST (JSON) | `/rest/threat_wallet_check` | JSON |
+| `threat_phone_check` | POST (JSON) | `/rest/threat_phone_check` | JSON |
+| `threat_ip_list` | POST (JSON) | `/rest/threat_ip_list` | JSON |
+| `ip_threat` | POST (JSON) | `/rest/ip_threat` | JSON |
+| `ip_threat_bulk` | POST (JSON) | `/rest/ip_threat/bulk` | JSON |
+| `ip_threat_feed` | POST (JSON) | `/rest/ip_threat/feed` | JSON |
+| `request_nhis_premium_arrears_check` | POST (JSON) | `/rest/req_nhis_premium_arrears_check` | JSON |
+| `request_vehicle_status_check` | POST (JSON) | `/rest/req_vehicle_status_check` | JSON |
+| `request_vehicle_commercial_check` | POST (JSON) | `/rest/req_vehicle_commercial_check` | JSON |
+| `request_vehicle_vin_match` | POST (JSON) | `/rest/req_vehicle_vin_match` | JSON |
+| `request_vehicle_inspection_due` | POST (JSON) | `/rest/req_vehicle_inspection_due` | JSON |
+| `request_vehicle_lien_check` | POST (JSON) | `/rest/req_vehicle_lien_check` | JSON |
+| `request_vehicle_tax_check` | POST (JSON) | `/rest/req_vehicle_tax_check` | JSON |
+| `request_vehicle_insurance_check` | POST (JSON) | `/rest/req_vehicle_insurance_check` | JSON |
+| `request_vehicle_tuning_check` | POST (JSON) | `/rest/req_vehicle_tuning_check` | JSON |
+| `request_vehicle_total_loss_check` | POST (JSON) | `/rest/req_vehicle_total_loss_check` | JSON |
+| `request_local_tax_arrears_check` | POST (JSON) | `/rest/req_local_tax_arrears_check` | JSON |
+| `request_landlord_tax_arrears_check` | POST (JSON) | `/rest/req_landlord_tax_arrears_check` | JSON |
+| `request_building_owner_match` | POST (JSON) | `/rest/req_building_owner_match` | JSON |
+| `registry_case_status` | POST (JSON) | `/rest/registry_case_status` | JSON |
+| `sanctions_screening` | POST (JSON) | `/rest/sanctions_screening` | JSON |
+| `geo_intel_population` | POST (JSON) | `/rest/geo_intel_population` | JSON |
+| `geo_intel_household` | POST (JSON) | `/rest/geo_intel_household` | JSON |
+| `geo_intel_company` | POST (JSON) | `/rest/geo_intel_company` | JSON |
+| `geo_intel_boundary` | POST (JSON) | `/rest/geo_intel_boundary` | JSON |
+| `geo_intel_transcoord` | POST (JSON) | `/rest/geo_intel_transcoord` | JSON |
+| `geo_intel_reverse` | POST (JSON) | `/rest/geo_intel_reverse` | JSON |
+| `geo_intel_living_pop` | POST (JSON) | `/rest/geo_intel_living_pop` | JSON |
+| `geo_intel_living_pop_district` | POST (JSON) | `/rest/geo_intel_living_pop_district` | JSON |
+| `geo_intel_est_sales` | POST (JSON) | `/rest/geo_intel_est_sales` | JSON |
+| `geo_intel_subway_flow` | POST (JSON) | `/rest/geo_intel_subway_flow` | JSON |
+| `biz_density` | POST (JSON) | `/rest/biz_density` | JSON |
+| `biz_industry_mix` | POST (JSON) | `/rest/biz_industry_mix` | JSON |
+| `biz_open_close` | POST (JSON) | `/rest/biz_open_close` | JSON |
+| `biz_competitors` | POST (JSON) | `/rest/biz_competitors` | JSON |
+| `biz_vacancy_scan` | POST (JSON) | `/rest/biz_vacancy_scan` | JSON |
+| `biz_status_lookup` | POST (JSON) | `/rest/biz_status_lookup` | JSON |
+| `biz_survival_stats` | POST (JSON) | `/rest/biz_survival_stats` | JSON |
+| `biz_compare` | POST (JSON) | `/rest/biz_compare` | JSON |
+| `biz_heat_grid` | POST (JSON) | `/rest/biz_heat_grid` | JSON |
+| `biz_new_stores` | POST (JSON) | `/rest/biz_new_stores` | JSON |
+| `auction_location_brief` | POST (JSON) | `/rest/auction_location_brief` | JSON |
+| `building_area_check` | POST (JSON) | `/rest/building_area_check` | JSON |
+| `land_zoning_check` | POST (JSON) | `/rest/land_zoning_check` | JSON |
+| `building_seismic_check` | POST (JSON) | `/rest/building_seismic_check` | JSON |
+| `building_parking_elevator_check` | POST (JSON) | `/rest/building_parking_elevator_check` | JSON |
+| `account_holder_match` | POST (JSON) | `/rest/account_holder_match` | JSON |
+| `building_profile_autofill` | POST (JSON) | `/rest/building_profile_autofill` | JSON |
+| `biz_invoice_ready` | POST (JSON) | `/rest/biz_invoice_ready` | JSON |
+| `biz_registry_summary` | POST (JSON) | `/rest/biz_registry_summary` | JSON |
+| `biz_monthly_sales_estimate` | POST (JSON) | `/rest/biz_monthly_sales_estimate` | JSON |
+| `web_page_diff_check` | POST (JSON) | `/rest/web_page_diff_check` | JSON |
+| `jeonse_ratio_check` | POST (JSON) | `/rest/jeonse_ratio_check` | JSON |
+| `biz_density_check` | POST (JSON) | `/rest/biz_density_check` | JSON |
+| `vin_decode_check` | POST (JSON) | `/rest/vin_decode_check` | JSON |
+| `tire_size_match` | POST (JSON) | `/rest/tire_size_match` | JSON |
+| `webhook_signature_verify` | POST (JSON) | `/rest/webhook_signature_verify` | JSON |
+| `business_doc_valid` | POST (JSON) | `/rest/business_doc_valid` | JSON |
+| `doc_struct_ready` | POST (JSON) | `/rest/doc_struct_ready` | JSON |
+| `doc_schema_extract` | POST (JSON) | `/rest/doc_schema_extract` | JSON |
+| `contract_clause_extract` | POST (JSON) | `/rest/contract_clause_extract` | JSON |
+| `text_translate` | POST (JSON) | `/rest/text_translate` | JSON |
+| `text_embedding` | POST (JSON) | `/rest/text_embedding` | JSON |
+| `apt_price_trend` | POST (JSON) | `/rest/apt_price_trend` | JSON |
+| `seoul_poptime_report` | POST (JSON) | `/rest/seoul_poptime_report` | JSON |
+| `seoul_pop_compare` | POST (JSON) | `/rest/seoul_pop_compare` | JSON |
+| `seoul_pop_trend` | POST (JSON) | `/rest/seoul_pop_trend` | JSON |
+| `geo_age_structure` | POST (JSON) | `/rest/geo_age_structure` | JSON |
+| `geo_extinction_index` | POST (JSON) | `/rest/geo_extinction_index` | JSON |
+| `seoul_subway_crowd_check` | POST (JSON) | `/rest/seoul_subway_crowd_check` | JSON |
+| `seoul_pop_evening_check` | POST (JSON) | `/rest/seoul_pop_evening_check` | JSON |
+| `biz_open_close_check` | POST (JSON) | `/rest/biz_open_close_check` | JSON |
+| `biz_survival_check` | POST (JSON) | `/rest/biz_survival_check` | JSON |
+| `biz_vacancy_check` | POST (JSON) | `/rest/biz_vacancy_check` | JSON |
+| `biz_status_check` | POST (JSON) | `/rest/biz_status_check` | JSON |
+| `biz_area_compare` | POST (JSON) | `/rest/biz_area_compare` | JSON |
+| `biz_new_stores_check` | POST (JSON) | `/rest/biz_new_stores_check` | JSON |
+| `toll_fare` | POST (JSON) | `/rest/toll_fare` | JSON |
+| `charging_station` | POST (JSON) | `/rest/charging_station` | JSON |
+| `fuel_price` | POST (JSON) | `/rest/fuel_price` | JSON |
+| `corp_outline_lookup` | POST (JSON) | `/rest/corp_outline_lookup` | JSON |
+| `biz_license_lookup` | POST (JSON) | `/rest/biz_license_lookup` | JSON |
+| `bid_contract_lookup` | POST (JSON) | `/rest/bid_contract_lookup` | JSON |
+| `ip_geo_basic` | POST (JSON) | `/rest/ip_geo_basic` | JSON |
+| `ip_geo_detail` | POST (JSON) | `/rest/ip_geo_detail` | JSON |
+| `ip_asn` | POST (JSON) | `/rest/ip_asn` | JSON |
+| `ip_isp` | POST (JSON) | `/rest/ip_isp` | JSON |
+| `ip_domain` | POST (JSON) | `/rest/ip_domain` | JSON |
+| `ip_connection_type` | POST (JSON) | `/rest/ip_connection_type` | JSON |
+| `ip_network` | POST (JSON) | `/rest/ip_network` | JSON |
+| `ip_geo_confidence` | POST (JSON) | `/rest/ip_geo_confidence` | JSON |
+| `ip_eu_check` | POST (JSON) | `/rest/ip_eu_check` | JSON |
+| `ip_company` | POST (JSON) | `/rest/ip_company` | JSON |
+| `ip_vpn_check` | POST (JSON) | `/rest/ip_vpn_check` | JSON |
+| `ip_proxy_check` | POST (JSON) | `/rest/ip_proxy_check` | JSON |
+| `ip_hosting_check` | POST (JSON) | `/rest/ip_hosting_check` | JSON |
+| `ip_tor_check` | POST (JSON) | `/rest/ip_tor_check` | JSON |
+| `ip_anonymous` | POST (JSON) | `/rest/ip_anonymous` | JSON |
+| `ip_risk_score` | POST (JSON) | `/rest/ip_risk_score` | JSON |
+| `ip_region_policy` | POST (JSON) | `/rest/ip_region_policy` | JSON |
+| `ip_bot_likelihood` | POST (JSON) | `/rest/ip_bot_likelihood` | JSON |
+| `ip_geo_batch` | POST (JSON) | `/rest/ip_geo_batch` | JSON |
+| `image_quote` | POST (JSON) | `/rest/image-generation/quote` | JSON |
+| `doc_struct` | POST (JSON) | `/rest/doc_struct` | JSON |
+| `transfer1won` | POST | `/rest/transfer_1won` | JSON |
+| `account_realname` | POST | `/rest/account_realname` | JSON |
+| `bank_code` | POST | `/rest/bank_code` | JSON |
+| `crypto_market` | POST | `/rest/crypto_market` | JSON |
+| `loan_interest_rate` | POST | `/rest/loan_interest_rate` | JSON |
+| `intl_interest_rate` | POST | `/rest/intl_interest_rate` | JSON |
+| `identi_card1` | POST | `/rest/identi_card/1` | JSON |
+| `identi_card2` | POST | `/rest/identi_card/2` | JSON |
+| `identi_card3` | POST | `/rest/identi_card/3` | JSON |
+| `identi_card4` | POST | `/rest/identi_card/4` | JSON |
+| `identi_card5` | POST | `/rest/identi_card/5` | JSON |
+| `identi_card_image1` | POST | `/rest/identi_card_image/1` | JSON |
+| `identi_card_image2` | POST | `/rest/identi_card_image/2` | JSON |
+| `identi_card_image3` | POST | `/rest/identi_card_image/3` | JSON |
+| `identi_card_image4` | POST | `/rest/identi_card_image/4` | JSON |
+| `identi_card_image5` | POST | `/rest/identi_card_image/5` | JSON |
+| `name_rrn_auth` | POST | `/rest/name_rrn_auth` | JSON |
+| `payment_card_ocr` | POST | `/rest/payment_card_ocr` | JSON |
+| `ocr_identi1` | POST | `/rest/ocr_identi1` | JSON |
+| `ocr_identi2` | POST | `/rest/ocr_identi2` | JSON |
+| `ocr_identi3` | POST | `/rest/ocr_identi3` | JSON |
+| `ocr_identi4` | POST | `/rest/ocr_identi4` | JSON |
+| `ocr_identi5` | POST | `/rest/ocr_identi5` | JSON |
+| `land_rt_price` | POST | `/rest/land_rt_price` | JSON |
+| `request_pccc` | POST | `/rest/req_pccc` | JSON |
+| `get_car_flooding` | POST | `/rest/get_car_flooding` | JSON |
+| `get_car_scrap` | POST | `/rest/get_car_scrap` | JSON |
+| `vehicle_parts` | POST | `/rest/vehicle_parts` | JSON |
+| `vehicle_part` | POST | `/rest/vehicle_part` | JSON |
+| `vehicle_part_fit` | POST | `/rest/vehicle_part_fit` | JSON |
+| `email_risk_batch` | POST (JSON) | `/rest/email_risk_batch` | JSON |
+| `check_spam_number` | POST | `/rest/check_spam_number` | JSON |
+| `info` | POST | `/rest/info` | JSON |
+| `debarred_company` | POST | `/rest/debarred_company` | JSON |
+| `land_info` | POST | `/rest/land_info` | JSON |
+| `tax_cert_verify` | POST | `/rest/tax_cert_verify` | JSON |
+| `tax_invoice_third_party_check` | POST | `/rest/tax_invoice_third_party_check` | JSON |
+| `std_price_commercial` | POST | `/rest/std_price_commercial` | JSON |
+| `building_std_value` | POST | `/rest/building_std_value` | JSON |
+| `house_market_value` | POST | `/rest/house_market_value` | JSON |
+| `property_trade_cases` | POST | `/rest/property_trade_cases` | JSON |
+| `geo_site_score` | POST | `/rest/geo_site_score` | JSON |
+| `geo_address_cleanup` | POST | `/rest/geo_address_cleanup` | JSON |
+| `request_building_register` | POST | `/rest/req_building_register` | JSON |
+| `request_cash_receipt_issue` | POST | `/rest/req_cash_receipt_issue` | JSON |
+| `request_cash_receipt_cancel` | POST | `/rest/req_cash_receipt_cancel` | JSON |
+| `request_cash_receipt_amend` | POST | `/rest/req_cash_receipt_amend` | JSON |
+| `request_cash_receipt_list` | POST | `/rest/req_cash_receipt_list` | JSON |
+| `request_income_by_payer` | POST | `/rest/req_income_by_payer` | JSON |
+| `request_income_data_check` | POST | `/rest/req_income_data_check` | JSON |
+| `request_tax_payment_history` | POST | `/rest/req_tax_payment_history` | JSON |
+| `request_kb_account_list` | POST | `/rest/req_kb_account_list` | JSON |
+| `request_kb_transaction_history` | POST | `/rest/req_kb_transaction_history` | JSON |
+| `request_kb_biz_account_list` | POST | `/rest/req_kb_biz_account_list` | JSON |
+| `request_kb_biz_transaction_history` | POST | `/rest/req_kb_biz_transaction_history` | JSON |
+| `request_ibk_account_list` | POST | `/rest/req_ibk_account_list` | JSON |
+| `request_ibk_transaction_history` | POST | `/rest/req_ibk_transaction_history` | JSON |
+| `request_ibk_biz_account_list` | POST | `/rest/req_ibk_biz_account_list` | JSON |
+| `request_ibk_biz_transaction_history` | POST | `/rest/req_ibk_biz_transaction_history` | JSON |
+| `request_hana_account_list` | POST | `/rest/req_hana_account_list` | JSON |
+| `request_hana_transaction_history` | POST | `/rest/req_hana_transaction_history` | JSON |
+| `request_hana_biz_account_list` | POST | `/rest/req_hana_biz_account_list` | JSON |
+| `request_hana_biz_transaction_history` | POST | `/rest/req_hana_biz_transaction_history` | JSON |
+| `request_nh_account_list` | POST | `/rest/req_nh_account_list` | JSON |
+| `request_nh_transaction_history` | POST | `/rest/req_nh_transaction_history` | JSON |
+| `request_kb_account_detail` | POST | `/rest/req_kb_account_detail` | JSON |
+| `request_kb_biz_account_detail` | POST | `/rest/req_kb_biz_account_detail` | JSON |
+| `request_ibk_account_detail` | POST | `/rest/req_ibk_account_detail` | JSON |
+| `request_ibk_biz_account_detail` | POST | `/rest/req_ibk_biz_account_detail` | JSON |
+| `request_hana_account_detail` | POST | `/rest/req_hana_account_detail` | JSON |
+| `request_hana_biz_account_detail` | POST | `/rest/req_hana_biz_account_detail` | JSON |
+| `request_nh_account_detail` | POST | `/rest/req_nh_account_detail` | JSON |
+| `request_kb_transfer_limit` | POST | `/rest/req_kb_transfer_limit` | JSON |
+| `request_kb_biz_transfer_limit` | POST | `/rest/req_kb_biz_transfer_limit` | JSON |
+| `request_ibk_transfer_limit` | POST | `/rest/req_ibk_transfer_limit` | JSON |
+| `request_ibk_biz_transfer_limit` | POST | `/rest/req_ibk_biz_transfer_limit` | JSON |
+| `request_hana_transfer_limit` | POST | `/rest/req_hana_transfer_limit` | JSON |
+| `request_hana_biz_transfer_limit` | POST | `/rest/req_hana_biz_transfer_limit` | JSON |
+| `request_nh_transfer_limit` | POST | `/rest/req_nh_transfer_limit` | JSON |
+| `request_kb_passbook_copy` | POST | `/rest/req_kb_passbook_copy` | JSON |
+| `request_kb_biz_passbook_copy` | POST | `/rest/req_kb_biz_passbook_copy` | JSON |
+| `request_ibk_passbook_copy` | POST | `/rest/req_ibk_passbook_copy` | JSON |
+| `request_ibk_biz_passbook_copy` | POST | `/rest/req_ibk_biz_passbook_copy` | JSON |
+| `request_hana_passbook_copy` | POST | `/rest/req_hana_passbook_copy` | JSON |
+| `request_hana_biz_passbook_copy` | POST | `/rest/req_hana_biz_passbook_copy` | JSON |
+| `request_nh_passbook_copy` | POST | `/rest/req_nh_passbook_copy` | JSON |
+| `request_kb_bank_bundle` | POST | `/rest/req_kb_bank_bundle` | JSON |
+| `request_kb_biz_bank_bundle` | POST | `/rest/req_kb_biz_bank_bundle` | JSON |
+| `request_ibk_bank_bundle` | POST | `/rest/req_ibk_bank_bundle` | JSON |
+| `request_ibk_biz_bank_bundle` | POST | `/rest/req_ibk_biz_bank_bundle` | JSON |
+| `request_hana_bank_bundle` | POST | `/rest/req_hana_bank_bundle` | JSON |
+| `request_hana_biz_bank_bundle` | POST | `/rest/req_hana_biz_bank_bundle` | JSON |
+| `request_shinhan_biz_account_list` | POST | `/rest/req_shinhan_biz_account_list` | JSON |
+| `request_shinhan_biz_transaction_history` | POST | `/rest/req_shinhan_biz_transaction_history` | JSON |
+| `request_shinhan_biz_account_detail` | POST | `/rest/req_shinhan_biz_account_detail` | JSON |
+| `request_shinhan_biz_passbook_copy` | POST | `/rest/req_shinhan_biz_passbook_copy` | JSON |
+| `request_shinhan_biz_bank_bundle` | POST | `/rest/req_shinhan_biz_bank_bundle` | JSON |
+| `request_nh_bank_bundle` | POST | `/rest/req_nh_bank_bundle` | JSON |
+| `request_shinhan_biz_transfer_limit` | POST | `/rest/req_shinhan_biz_transfer_limit` | JSON |
+| `request_woori_biz_transfer_limit` | POST | `/rest/req_woori_biz_transfer_limit` | JSON |
+| `request_nh_biz_transfer_limit` | POST | `/rest/req_nh_biz_transfer_limit` | JSON |
+| `request_bccard_biz_card_limit` | POST | `/rest/req_bccard_biz_card_limit` | JSON |
+| `request_shinhancard_biz_card_limit` | POST | `/rest/req_shinhancard_biz_card_limit` | JSON |
+| `request_hanacard_biz_card_limit` | POST | `/rest/req_hanacard_biz_card_limit` | JSON |
+| `request_hana_biz_card_limit` | POST | `/rest/req_hana_biz_card_limit` | JSON |
+| `request_woori_biz_card_limit` | POST | `/rest/req_woori_biz_card_limit` | JSON |
+| `request_shinhan_biz_card_limit` | POST | `/rest/req_shinhan_biz_card_limit` | JSON |
+| `request_lottecard_biz_card_list` | POST | `/rest/req_lottecard_biz_card_list` | JSON |
+| `request_lottecard_biz_transaction_history` | POST | `/rest/req_lottecard_biz_transaction_history` | JSON |
+| `request_lottecard_biz_card_limit` | POST | `/rest/req_lottecard_biz_card_limit` | JSON |
+| `request_wooricard_biz_card_list` | POST | `/rest/req_wooricard_biz_card_list` | JSON |
+| `request_wooricard_biz_transaction_history` | POST | `/rest/req_wooricard_biz_transaction_history` | JSON |
+| `request_wooricard_biz_card_limit` | POST | `/rest/req_wooricard_biz_card_limit` | JSON |
+| `request_nhcard_biz_card_list` | POST | `/rest/req_nhcard_biz_card_list` | JSON |
+| `request_nhcard_biz_transaction_history` | POST | `/rest/req_nhcard_biz_transaction_history` | JSON |
+| `request_nhcard_biz_card_limit` | POST | `/rest/req_nhcard_biz_card_limit` | JSON |
+| `request_woori_biz_account_list` | POST | `/rest/req_woori_biz_account_list` | JSON |
+| `request_woori_biz_transaction_history` | POST | `/rest/req_woori_biz_transaction_history` | JSON |
+| `request_woori_biz_account_detail` | POST | `/rest/req_woori_biz_account_detail` | JSON |
+| `request_nh_biz_account_list` | POST | `/rest/req_nh_biz_account_list` | JSON |
+| `request_nh_biz_transaction_history` | POST | `/rest/req_nh_biz_transaction_history` | JSON |
+| `request_kbcard_biz_card_list` | POST | `/rest/req_kbcard_biz_card_list` | JSON |
+| `request_kbcard_biz_card_limit` | POST | `/rest/req_kbcard_biz_card_limit` | JSON |
+| `request_kbcard_biz_card_detail` | POST | `/rest/req_kbcard_biz_card_detail` | JSON |
+| `request_kbcard_biz_transaction_history` | POST | `/rest/req_kbcard_biz_transaction_history` | JSON |
+| `request_kbcard_biz_transaction_detail` | POST | `/rest/req_kbcard_biz_transaction_detail` | JSON |
+| `request_kbcard_biz_statement` | POST | `/rest/req_kbcard_biz_statement` | JSON |
+| `request_kbcard_biz_next_payment` | POST | `/rest/req_kbcard_biz_next_payment` | JSON |
+| `request_kbcard_biz_overdue` | POST | `/rest/req_kbcard_biz_overdue` | JSON |
+| `request_kbcard_biz_monthly_usage` | POST | `/rest/req_kbcard_biz_monthly_usage` | JSON |
+| `request_kbcard_biz_slip_history` | POST | `/rest/req_kbcard_biz_slip_history` | JSON |
+| `request_hanacard_biz_statement` | POST | `/rest/req_hanacard_biz_statement` | JSON |
+| `request_hanacard_biz_next_payment` | POST | `/rest/req_hanacard_biz_next_payment` | JSON |
+| `request_hanacard_biz_overdue` | POST | `/rest/req_hanacard_biz_overdue` | JSON |
+| `request_hanacard_biz_monthly_usage` | POST | `/rest/req_hanacard_biz_monthly_usage` | JSON |
+| `request_hanacard_biz_slip_history` | POST | `/rest/req_hanacard_biz_slip_history` | JSON |
+| `request_shinhancard_biz_statement` | POST | `/rest/req_shinhancard_biz_statement` | JSON |
+| `request_shinhancard_biz_next_payment` | POST | `/rest/req_shinhancard_biz_next_payment` | JSON |
+| `request_shinhancard_biz_overdue` | POST | `/rest/req_shinhancard_biz_overdue` | JSON |
+| `request_shinhancard_biz_monthly_usage` | POST | `/rest/req_shinhancard_biz_monthly_usage` | JSON |
+| `request_shinhancard_biz_slip_history` | POST | `/rest/req_shinhancard_biz_slip_history` | JSON |
+| `request_lottecard_biz_statement` | POST | `/rest/req_lottecard_biz_statement` | JSON |
+| `request_lottecard_biz_next_payment` | POST | `/rest/req_lottecard_biz_next_payment` | JSON |
+| `request_lottecard_biz_overdue` | POST | `/rest/req_lottecard_biz_overdue` | JSON |
+| `request_lottecard_biz_monthly_usage` | POST | `/rest/req_lottecard_biz_monthly_usage` | JSON |
+| `request_lottecard_biz_slip_history` | POST | `/rest/req_lottecard_biz_slip_history` | JSON |
+| `request_wooricard_biz_statement` | POST | `/rest/req_wooricard_biz_statement` | JSON |
+| `request_wooricard_biz_next_payment` | POST | `/rest/req_wooricard_biz_next_payment` | JSON |
+| `request_wooricard_biz_overdue` | POST | `/rest/req_wooricard_biz_overdue` | JSON |
+| `request_wooricard_biz_monthly_usage` | POST | `/rest/req_wooricard_biz_monthly_usage` | JSON |
+| `request_wooricard_biz_slip_history` | POST | `/rest/req_wooricard_biz_slip_history` | JSON |
+| `request_nhcard_biz_statement` | POST | `/rest/req_nhcard_biz_statement` | JSON |
+| `request_nhcard_biz_next_payment` | POST | `/rest/req_nhcard_biz_next_payment` | JSON |
+| `request_nhcard_biz_overdue` | POST | `/rest/req_nhcard_biz_overdue` | JSON |
+| `request_nhcard_biz_monthly_usage` | POST | `/rest/req_nhcard_biz_monthly_usage` | JSON |
+| `request_nhcard_biz_slip_history` | POST | `/rest/req_nhcard_biz_slip_history` | JSON |
+| `request_hanacard_biz_transaction_detail` | POST | `/rest/req_hanacard_biz_transaction_detail` | JSON |
+| `request_shinhancard_biz_transaction_detail` | POST | `/rest/req_shinhancard_biz_transaction_detail` | JSON |
+| `request_lottecard_biz_transaction_detail` | POST | `/rest/req_lottecard_biz_transaction_detail` | JSON |
+| `request_wooricard_biz_transaction_detail` | POST | `/rest/req_wooricard_biz_transaction_detail` | JSON |
+| `request_nhcard_biz_transaction_detail` | POST | `/rest/req_nhcard_biz_transaction_detail` | JSON |
+| `request_bccard_biz_transaction_detail` | POST | `/rest/req_bccard_biz_transaction_detail` | JSON |
+| `request_wetax_history` | POST | `/rest/req_wetax_history` | JSON |
+| `request_nh_biz_account_detail` | POST | `/rest/req_nh_biz_account_detail` | JSON |
+| `request_nh_biz_passbook_copy` | POST | `/rest/req_nh_biz_passbook_copy` | JSON |
+| `request_woori_biz_passbook_copy` | POST | `/rest/req_woori_biz_passbook_copy` | JSON |
+| `request_nh_biz_foreign_account_list` | POST | `/rest/req_nh_biz_foreign_account_list` | JSON |
+| `request_nh_biz_loan_account_list` | POST | `/rest/req_nh_biz_loan_account_list` | JSON |
+| `request_woori_biz_foreign_account_list` | POST | `/rest/req_woori_biz_foreign_account_list` | JSON |
+| `request_woori_biz_loan_account_list` | POST | `/rest/req_woori_biz_loan_account_list` | JSON |
+| `request_nh_biz_bank_bundle` | POST | `/rest/req_nh_biz_bank_bundle` | JSON |
+| `request_woori_biz_bank_bundle` | POST | `/rest/req_woori_biz_bank_bundle` | JSON |
+| `request_bccard_biz_card_list` | POST | `/rest/req_bccard_biz_card_list` | JSON |
+| `request_bccard_biz_transaction_history` | POST | `/rest/req_bccard_biz_transaction_history` | JSON |
+| `request_shinhancard_biz_card_list` | POST | `/rest/req_shinhancard_biz_card_list` | JSON |
+| `request_shinhancard_biz_transaction_history` | POST | `/rest/req_shinhancard_biz_transaction_history` | JSON |
+| `request_pkg_corporate_loan_check` | POST (JSON) | `/rest/req_pkg_corporate_loan_check` | JSON |
+| `request_pkg_phone_sale_check` | POST (JSON) | `/rest/req_pkg_phone_sale_check` | JSON |
+| `request_pkg_phone_recycle_check` | POST (JSON) | `/rest/req_pkg_phone_recycle_check` | JSON |
+| `request_pkg_rental_customer_check` | POST (JSON) | `/rest/req_pkg_rental_customer_check` | JSON |
+| `request_pkg_rental_install_check` | POST (JSON) | `/rest/req_pkg_rental_install_check` | JSON |
+| `request_pkg_seller_onboarding_check` | POST (JSON) | `/rest/req_pkg_seller_onboarding_check` | JSON |
+| `request_pkg_rental_biz_check` | POST (JSON) | `/rest/req_pkg_rental_biz_check` | JSON |
+| `scourt_case` | POST | `/rest/scourt_case` | JSON |
+| `request_hana_biz_card_list` | POST | `/rest/req_hana_biz_card_list` | JSON |
+| `request_hana_biz_card_transaction_history` | POST | `/rest/req_hana_biz_card_transaction_history` | JSON |
+| `request_hanacard_biz_card_list` | POST | `/rest/req_hanacard_biz_card_list` | JSON |
+| `request_hanacard_biz_transaction_history` | POST | `/rest/req_hanacard_biz_transaction_history` | JSON |
+| `request_shinhan_biz_card_list` | POST | `/rest/req_shinhan_biz_card_list` | JSON |
+| `request_shinhan_biz_card_transaction_history` | POST | `/rest/req_shinhan_biz_card_transaction_history` | JSON |
+| `request_woori_biz_card_list` | POST | `/rest/req_woori_biz_card_list` | JSON |
+| `request_ibk_biz_card_list` | POST | `/rest/req_ibk_biz_card_list` | JSON |
+| `request_ibk_biz_card_limit` | POST | `/rest/req_ibk_biz_card_limit` | JSON |
+| `request_ibk_biz_card_transaction_history` | POST | `/rest/req_ibk_biz_card_transaction_history` | JSON |
+| `request_ibk_biz_card_transaction_detail` | POST | `/rest/req_ibk_biz_card_transaction_detail` | JSON |
+| `request_ibk_biz_monthly_usage` | POST | `/rest/req_ibk_biz_monthly_usage` | JSON |
+| `request_ibk_biz_next_payment` | POST | `/rest/req_ibk_biz_next_payment` | JSON |
+| `request_ibk_biz_statement` | POST | `/rest/req_ibk_biz_statement` | JSON |
+| `request_ibk_biz_overdue` | POST | `/rest/req_ibk_biz_overdue` | JSON |
+| `request_ibk_biz_slip_history` | POST | `/rest/req_ibk_biz_slip_history` | JSON |
+| `request_ibk_biz_transit_history` | POST | `/rest/req_ibk_biz_transit_history` | JSON |
+| `request_local_tax_payment` | POST | `/rest/req_local_tax_payment` | JSON |
+| `request_police_penalty` | POST | `/rest/req_police_penalty` | JSON |
+| `request_mortgage_loan` | POST | `/rest/req_mortgage_loan` | JSON |
+| `request_housing_refund_balance` | POST | `/rest/req_housing_refund_balance` | JSON |
+| `request_housing_pension_balance` | POST | `/rest/req_housing_pension_balance` | JSON |
+| `request_housing_loan_stage` | POST | `/rest/req_housing_loan_stage` | JSON |
+| `request_mortgage_application` | POST | `/rest/req_mortgage_application` | JSON |
+| `request_parking_fine_target` | POST | `/rest/req_parking_fine_target` | JSON |
+| `request_confirm_verify` | POST | `/rest/req_confirm_verify` | JSON |
+| `request_power_bill` | POST | `/rest/req_power_bill` | JSON |
+| `request_military_service_cert` | POST | `/rest/req_military_service_cert` | JSON |
+| `request_driver_career_cert` | POST | `/rest/req_driver_career_cert` | JSON |
+| `request_local_tax_clearance_cert` | POST | `/rest/req_local_tax_clearance_cert` | JSON |
+| `request_building_register_cho` | POST | `/rest/req_building_register_cho` | JSON |
+| `request_land_register` | POST | `/rest/req_land_register` | JSON |
+| `request_cadastral_map` | POST | `/rest/req_cadastral_map` | JSON |
+| `request_forest_map` | POST | `/rest/req_forest_map` | JSON |
+| `request_tax_return_pdf` | POST | `/rest/req_tax_return_pdf` | JSON |
+| `request_business_sales` | POST | `/rest/req_business_sales` | JSON |
+| `request_business_purchase` | POST | `/rest/req_business_purchase` | JSON |
+| `request_etax_sales_list` | POST | `/rest/req_etax_sales_list` | JSON |
+| `request_etax_purchase_list` | POST | `/rest/req_etax_purchase_list` | JSON |
+| `request_etax_sales_summary` | POST | `/rest/req_etax_sales_summary` | JSON |
+| `request_etax_purchase_summary` | POST | `/rest/req_etax_purchase_summary` | JSON |
+| `request_etax_stats` | POST | `/rest/req_etax_stats` | JSON |
+| `request_etax_client_list` | POST | `/rest/req_etax_client_list` | JSON |
+| `request_etax_item_list` | POST | `/rest/req_etax_item_list` | JSON |
+| `request_etax_issue` | POST | `/rest/req_etax_issue` | JSON |
+| `request_etax_amend` | POST | `/rest/req_etax_amend` | JSON |
+| `request_etax_status` | POST | `/rest/req_etax_status` | JSON |
+| `request_vehicle_history` | POST | `/rest/req_vehicle_history` | JSON |
+| `request_income_bundle` | POST | `/rest/req_income_bundle` | JSON |
+| `request_tax_bundle` | POST | `/rest/req_tax_bundle` | JSON |
+| `request_housing_bundle` | POST | `/rest/req_housing_bundle` | JSON |
+| `request_license_bundle` | POST | `/rest/req_license_bundle` | JSON |
+| `kras_report_jobs_create` | POST | `/rest/kras_report_jobs` | JSON |
+| `kras_report_jobs_status` | POST | `/rest/kras_report_jobs/status` | JSON |
+| `kras_report_jobs_pdf` | POST | `/rest/kras_report_jobs/pdf` | JSON 또는 파일 / JSON or file |
+| `iros_monitor_register` | POST | `/rest/iros_monitor` | JSON |
+| `iros_monitor_status` | POST | `/rest/iros_monitor/status` | JSON |
+| `iros_monitor_changed` | POST | `/rest/iros_monitor/changed` | JSON |
+| `iros_monitor_list` | POST | `/rest/iros_monitor/list` | JSON |
+| `biz_search` | POST | `/rest/biz_search` | JSON |
+| `reverse_ip` | POST | `/rest/reverse_ip` | JSON |
+| `ip_history` | POST | `/rest/ip_history` | JSON |
+| `url_html` | POST | `/rest/url_html` | JSON |
+| `url_similarity` | POST | `/rest/url_similarity` | JSON |
+| `google_lens_search` | POST | `/rest/google_lens_search` | JSON |
+| `url_to_markdown` | POST | `/rest/url_to_markdown` | JSON |
+| `web_capture_extract` | POST | `/rest/web_capture_extract` | JSON |
+| `stt` | POST | `/rest/stt` | JSON |
+| `voice_change` | POST | `/rest/voice_change` | JSON 또는 파일 / JSON or file |
+| `face_blur` | POST | `/rest/face_blur` | JSON 또는 파일 / JSON or file |
+| `pdf_to_docx` | POST | `/rest/pdf_to_docx` | JSON 또는 파일 / JSON or file |
+| `pdf_to_image` | POST | `/rest/pdf_to_image` | JSON 또는 파일 / JSON or file |
+| `pdf_merge` | POST | `/rest/pdf_merge` | JSON 또는 파일 / JSON or file |
+| `docx_to_pdf` | POST | `/rest/docx_to_pdf` | JSON 또는 파일 / JSON or file |
+| `file_convert` | POST | `/rest/file_convert` | JSON 또는 파일 / JSON or file |
+| `hwp_to_pdf` | POST | `/rest/hwp_to_pdf` | JSON 또는 파일 / JSON or file |
+| `file_to_markdown` | POST | `/rest/file_to_markdown` | JSON |
+| `file_convert_formats` | GET | `/rest/file_convert/formats` | JSON |
+| `base64_to_image` | POST | `/rest/base64_to_image` | JSON 또는 파일 / JSON or file |
+| `set_watermark` | POST | `/rest/set_watermark` | JSON 또는 파일 / JSON or file |
+| `get_watermark` | POST | `/rest/get_watermark` | JSON |
+| `draw_watermark_pdf` | POST | `/rest/draw_watermark_pdf` | JSON 또는 파일 / JSON or file |
+| `draw_watermark_image` | POST | `/rest/draw_watermark_image` | JSON 또는 파일 / JSON or file |
+| `remove_watermark_image` | POST | `/rest/remove_watermark_image` | JSON 또는 파일 / JSON or file |
+| `remove_watermark_pdf` | POST | `/rest/remove_watermark_pdf` | JSON 또는 파일 / JSON or file |
+| `remove_watermark_video` | POST | `/rest/remove_watermark_video` | JSON 또는 파일 / JSON or file |
+| `nsfw_detection` | POST | `/rest/nsfw_detection` | JSON |
+| `image_similarity` | POST | `/rest/image_similarity` | JSON |
+| `video_to_mp3` | POST | `/rest/video_to_mp3` | JSON 또는 파일 / JSON or file |
+| `extract_video_thumbnail` | POST | `/rest/extract_video_thumbnail` | JSON 또는 파일 / JSON or file |
+| `word_cloud` | POST | `/rest/word_cloud` | JSON 또는 파일 / JSON or file |
+| `face_detection` | POST | `/rest/face_detection` | JSON |
+| `kyc_verify` | POST | `/rest/kyc_verify` | JSON |
+| `llm_models` | POST | `/rest/llm/models` | JSON |
+| `llm_chat` | POST | `/rest/llm/chat` | JSON |
+| `llm_sessions` | POST | `/rest/llm/sessions/create` | JSON |
+| `text_pronunciation` | POST | `/rest/llm/text_pronunciation` | JSON |

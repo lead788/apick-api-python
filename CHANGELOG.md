@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0 (2026-12-31)
+
+- 호출 메서드를 최신 상품 목록으로 늘렸습니다(총 731개): 사업자·상권 분석, 은행·법인카드, 차량·부동산 점검, IP·위협 조회, 문서 변환, 통계 조회 등.
+- Service methods now cover the latest product list (731 total).
+
 ## 1.1.0 (2026-12-16)
 
 - 호출 메서드를 217개에서 332개로 늘렸습니다. 경매 물건 권리분석 묶음(`court_auction_rights_ai_*`·`court_auction_total_ai_*`, 요청·결과·동기), 기업 공시 분석(`dart_financial_trend`·`dart_ownership`·`dart_company_report`), 등기부 AI 권리분석(`registry_ai_analysis`·`registry_realestate_ai`), 법원 경매 분석·감정평가서, 조건별 사업자 검색, 가족관계·건강보험·국민연금 증명 접수, 점검 묶음 상품 등을 더했습니다.

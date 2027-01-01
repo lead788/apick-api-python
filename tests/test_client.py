@@ -100,7 +100,8 @@ class ClientTests(unittest.TestCase):
         self.client.court_auction_rights_ai(court="가상지방법원", case_no="2099타경1234", item_no=1, registry_job_ids=["b" * 32])
         self.client.dart_ownership(corp_name="가상회사")
         self.assertEqual([s["path"] for s in Handler.seen], ["/rest/court_auction_total_ai/request", "/rest/court_auction_rights_ai", "/rest/dart_ownership"])
-        self.assertNotIn("biz_search_pro", SERVICES)
+        self.assertNotIn("crypto_market", SERVICES)
+        self.assertIn("trade_fx_rate", SERVICES)
         self.assertEqual(SERVICES["court_auction_total_ai"]["timeout"], 600)
 
     def test_form_service_sends_multipart_with_nested_fields(self):

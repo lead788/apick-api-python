@@ -10,7 +10,7 @@ from .errors import ApickApiError
 from .form import FilePart
 from .results import ApickBinaryResult, ApickMeta, ApickResult
 
-__version__ = "1.2.1"
+__version__ = "1.2.2"
 __all__ = [
     "ApickClient",
     "ApickApiError",

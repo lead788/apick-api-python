@@ -6,8 +6,8 @@
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-사업자·신분증·OCR·계좌·택배·부동산·차량·웹 데이터(페이지 Markdown, 검색, 크롤, llms.txt, 딥 리서치) 등 733개 호출을 메서드로 제공합니다. 외부 패키지 없이 표준 라이브러리만 씁니다.
-733 service methods, standard library only: business lookup, ID checks, OCR, parcel tracking, web data (page → Markdown, search, crawl, llms.txt, deep research) and more.
+사업자·신분증·OCR·계좌·택배·부동산·차량·웹 데이터(페이지 Markdown, 검색, 크롤, llms.txt, 딥 리서치) 등 756개 호출을 메서드로 제공합니다. 외부 패키지 없이 표준 라이브러리만 씁니다.
+756 service methods, standard library only: business lookup, ID checks, OCR, parcel tracking, web data (page → Markdown, search, crawl, llms.txt, deep research) and more.
 
 ## 설치 / Install
 
